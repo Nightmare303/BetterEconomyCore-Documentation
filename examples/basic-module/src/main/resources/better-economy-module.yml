@@ -1,0 +1,15 @@
+namespace: example
+version: '1.0.0'
+requires:
+  core: '1.0.0'
+  capabilities:
+    - core:module-session
+    - core:taxonomy-registry
+provides:
+  capabilities:
+    - example:rewards
+taxonomies:
+  - example:reward
+metadata:
+  purpose: documentation-example
+

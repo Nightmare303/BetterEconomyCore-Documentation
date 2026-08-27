@@ -1,0 +1,8 @@
+name: BetterEconomyExampleModule
+version: '1.0.0'
+main: com.example.economy.ExampleModulePlugin
+api-version: '1.21'
+description: 'Minimal BetterEconomy Core Platform API example'
+depend:
+  - BetterEconomyCore
+
