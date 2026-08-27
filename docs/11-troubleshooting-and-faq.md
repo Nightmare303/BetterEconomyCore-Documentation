@@ -62,6 +62,7 @@ SQLite uses `plugins/BetterEconomyCore/database.db`. MySQL uses the configured d
 
 ## Where should I report a problem?
 
+@NightmareSupportBot on Telegram.
 Include:
 
 - Core version;
